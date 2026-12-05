@@ -10,11 +10,9 @@ const init = () => {
   tabLists.forEach((tabList) => {
     const tabs = tabList.querySelectorAll(':scope > [role="tab"]');
 
-    let tabFocus;
-
     tabs.forEach((tab, index) => {
       tab.addEventListener("click", (event) => {
-        tabList.dataset.activeTab = tabFocus = index;
+        tabList.dataset.activeTab = index;
 
         const controls = tab.getAttribute("aria-controls");
 
@@ -62,9 +60,9 @@ const init = () => {
       });
     });
 
-    tabFocus = parseInt(tabList.dataset.activeTab);
-
     tabList.addEventListener("keydown", (event) => {
+      let tabFocus = parseInt(tabList.dataset.activeTab);
+
       if (["ArrowLeft", "ArrowRight"].includes(event.key)) {
         tabs[tabFocus].setAttribute("tabindex", "-1");
 
