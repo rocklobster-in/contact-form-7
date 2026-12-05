@@ -10,37 +10,12 @@ const init = () => {
   tabLists.forEach((tabList) => {
     const tabs = tabList.querySelectorAll(':scope > [role="tab"]');
 
-    let tabFocus = parseInt(tabList.dataset.activeTab);
+    let tabFocus;
 
-    tabList.addEventListener("keydown", (event) => {
-      if (["ArrowLeft", "ArrowRight"].includes(event.key)) {
-        tabs[tabFocus].setAttribute("tabindex", "-1");
-
-        if ("ArrowLeft" === event.key) {
-          tabFocus -= 1;
-
-          if (tabFocus < 0) {
-            tabFocus = tabs.length - 1;
-          }
-        }
-
-        if ("ArrowRight" === event.key) {
-          tabFocus += 1;
-
-          if (tabs.length <= tabFocus) {
-            tabFocus = 0;
-          }
-        }
-
-        tabs[tabFocus].setAttribute("tabindex", "0");
-        tabs[tabFocus].focus();
-
-        tabList.dataset.activeTab = tabFocus;
-      }
-    });
-
-    tabs.forEach((tab) => {
+    tabs.forEach((tab, index) => {
       tab.addEventListener("click", (event) => {
+        tabList.dataset.activeTab = tabFocus = index;
+
         const controls = tab.getAttribute("aria-controls");
 
         if (!controls) {
@@ -85,6 +60,35 @@ const init = () => {
             input.value = activePanel.id;
           });
       });
+    });
+
+    tabFocus = parseInt(tabList.dataset.activeTab);
+
+    tabList.addEventListener("keydown", (event) => {
+      if (["ArrowLeft", "ArrowRight"].includes(event.key)) {
+        tabs[tabFocus].setAttribute("tabindex", "-1");
+
+        if ("ArrowLeft" === event.key) {
+          tabFocus -= 1;
+
+          if (tabFocus < 0) {
+            tabFocus = tabs.length - 1;
+          }
+        }
+
+        if ("ArrowRight" === event.key) {
+          tabFocus += 1;
+
+          if (tabs.length <= tabFocus) {
+            tabFocus = 0;
+          }
+        }
+
+        tabs[tabFocus].setAttribute("tabindex", "0");
+        tabs[tabFocus].focus();
+
+        tabList.dataset.activeTab = tabFocus;
+      }
     });
   });
 };
