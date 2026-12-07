@@ -148,6 +148,25 @@ final class WPCF7_SWV_Schema extends CompositeRule {
 
 
 	/**
+	 * Adds a sub-rule to this schema.
+	 *
+	 * wpcf7_swv_create_rule() returns null when the rule is not available,
+	 * for example when it has been removed through the
+	 * wpcf7_swv_available_rules filter. Such a rule is skipped.
+	 *
+	 * @param AbstractRule|null $rule Sub-rule to be added.
+	 * @return bool True if the rule has been added, false otherwise.
+	 */
+	public function addRule( ?AbstractRule $rule ): bool {
+		if ( null === $rule ) {
+			return false;
+		}
+
+		return parent::addRule( $rule );
+	}
+
+
+	/**
  	 * Validates the form data according to the logic defined by this rule.
  	 *
  	 * @param FormDataTree $form_data Form data.
@@ -191,9 +210,9 @@ final class WPCF7_SWV_Schema extends CompositeRule {
  	 *
      * @deprecated 6.2 Use addRule()
 	 *
-	 * @param AbstractRule $rule Sub-rule to be added.
+	 * @param AbstractRule|null $rule Sub-rule to be added.
  	 */
-	public function add_rule( AbstractRule $rule ) {
+	public function add_rule( ?AbstractRule $rule ) {
 		wpcf7_deprecated_function( __METHOD__, '6.2',
 			'WPCF7_SWV_Schema::addRule'
 		);
