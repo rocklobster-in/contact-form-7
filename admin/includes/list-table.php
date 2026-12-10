@@ -290,7 +290,7 @@ class WPCF7_List_Table extends WP_List_Table {
 			) );
 		}
 
-		return $this->row_actions( $actions );
+		return $this->row_actions( $actions, true );
 	}
 
 	public function column_author( $item ) {
