@@ -105,6 +105,10 @@ function wpcf7_quiz_validation_filter( $result, $tag ) {
 
 	$answer = wpcf7_superglobal_post( $name );
 
+	if ( ! is_string( $answer ) ) { // e.g. posted as an array
+		$answer = '';
+	}
+
 	$answer = wpcf7_canonicalize( $answer, array(
 		'strip_separators' => true,
 	) );
@@ -112,6 +116,10 @@ function wpcf7_quiz_validation_filter( $result, $tag ) {
 	$answer_hash = wp_hash( $answer, 'wpcf7_quiz' );
 
 	$expected_hash = wpcf7_superglobal_post( '_wpcf7_quiz_answer_' . $name );
+
+	if ( ! is_string( $expected_hash ) ) { // e.g. posted as an array
+		$expected_hash = '';
+	}
 
 	if ( ! hash_equals( $expected_hash, $answer_hash ) ) {
 		$result->invalidate( $tag, wpcf7_get_message( 'quiz_answer_not_correct' ) );

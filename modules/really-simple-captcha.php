@@ -175,7 +175,18 @@ add_filter(
 
 function wpcf7_captcha_validation_filter( $result, $tag ) {
 	$prefix = wpcf7_superglobal_post( '_wpcf7_captcha_challenge_' . $tag->name );
-	$response = wpcf7_canonicalize( wpcf7_superglobal_post( $tag->name ) );
+	$response = wpcf7_superglobal_post( $tag->name );
+
+	// A non-string value (e.g. posted as an array) is handled like a missing field.
+	if ( ! is_string( $prefix ) ) {
+		$prefix = '';
+	}
+
+	if ( ! is_string( $response ) ) {
+		$response = '';
+	}
+
+	$response = wpcf7_canonicalize( $response );
 
 	if ( ! wpcf7_check_captcha( $prefix, $response ) ) {
 		$result->invalidate( $tag, wpcf7_get_message( 'captcha_not_match' ) );

@@ -128,6 +128,10 @@ class WPCF7_Stripe_API {
 	 * @return array|bool An associative array if 200 OK, false otherwise.
 	 */
 	public function retrieve_payment_intent( $id ) {
+		if ( ! is_string( $id ) ) {
+			return false;
+		}
+
 		$endpoint = sprintf(
 			'https://api.stripe.com/v1/payment_intents/%s',
 			urlencode( $id )
@@ -164,6 +168,10 @@ class WPCF7_Stripe_API {
 	 * @return array|bool An associative array if 200 OK, false otherwise.
 	 */
 	public function update_payment_intent( $id, $parameters ) {
+		if ( ! is_string( $id ) ) {
+			return false;
+		}
+
 		$endpoint = sprintf(
 			'https://api.stripe.com/v1/payment_intents/%s',
 			urlencode( $id )
