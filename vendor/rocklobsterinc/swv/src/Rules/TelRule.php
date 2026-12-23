@@ -10,6 +10,8 @@ final class TelRule extends AbstractRule
 {
     const RULE_NAME = "tel";
 
+    const DESCRIPTION = "A `tel` rule verifies that the field specified by the `field` property is empty or contains a telephone number.";
+
     /**
      * Rule properties.
      */

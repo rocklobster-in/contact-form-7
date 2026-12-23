@@ -13,13 +13,6 @@
       "src/functions.php"
     ]
   },
-  "archive": {
-    "exclude": [
-      "/.*",
-      "/package-lock.json",
-      "/package.json"
-    ]
-  },
   "scripts": {
     "lint": "parallel-lint src/",
     "test": "phpunit"

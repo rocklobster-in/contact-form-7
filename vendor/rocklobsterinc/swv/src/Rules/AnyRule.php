@@ -9,6 +9,8 @@ final class AnyRule extends CompositeRule
 {
     const RULE_NAME = "any";
 
+    const DESCRIPTION = "An `any` rule verifies that at least one child rule in the `rules` property that matches the current context passes validation. Child rules are evaluated in order from the top; if any rule passes, the iteration terminates at that point.";
+
     /**
      * Rule properties.
      */

@@ -10,6 +10,8 @@ final class DateRule extends AbstractRule
 {
     const RULE_NAME = "date";
 
+    const DESCRIPTION = "A `date` rule verifies that the field specified by the `field` property is empty or contains a date value in the YYYY-MM-DD format.";
+
     /**
      * Rule properties.
      */

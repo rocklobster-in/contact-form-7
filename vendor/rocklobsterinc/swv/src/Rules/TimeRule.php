@@ -10,6 +10,8 @@ final class TimeRule extends AbstractRule
 {
     const RULE_NAME = "time";
 
+    const DESCRIPTION = "A `time` rule verifies that the field specified by the `field` property is empty or contains a time value in the hh:mm or hh:mm:ss format.";
+
     /**
      * Rule properties.
      */

@@ -8,16 +8,16 @@
     "packages": [
         {
             "name": "rocklobsterinc/form-data-tree",
-            "version": "v2.0.10",
+            "version": "v2.0.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/rocklobster-in/form-data-tree-php.git",
-                "reference": "cb238c45ad91de97b783da7544040e4f4c7bcec1"
+                "reference": "41bf037a65323a009252718e940843ec17553053"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/rocklobster-in/form-data-tree-php/zipball/cb238c45ad91de97b783da7544040e4f4c7bcec1",
-                "reference": "cb238c45ad91de97b783da7544040e4f4c7bcec1",
+                "url": "https://api.github.com/repos/rocklobster-in/form-data-tree-php/zipball/41bf037a65323a009252718e940843ec17553053",
+                "reference": "41bf037a65323a009252718e940843ec17553053",
                 "shasum": ""
             },
             "require": {
@@ -49,23 +49,23 @@
             "description": "FormDataTree for PHP",
             "support": {
                 "issues": "https://github.com/rocklobster-in/form-data-tree-php/issues",
-                "source": "https://github.com/rocklobster-in/form-data-tree-php/tree/v2.0.10"
+                "source": "https://github.com/rocklobster-in/form-data-tree-php/tree/v2.0.11"
             },
-            "time": "2026-10-29T11:22:46+00:00",
-            "published-time": "2026-10-29T11:23:44+00:00"
+            "time": "2026-12-22T07:36:31+00:00",
+            "published-time": "2026-12-22T07:37:38+00:00"
         },
         {
             "name": "rocklobsterinc/functions",
-            "version": "v1.1.0",
+            "version": "v1.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/rocklobster-in/functions-php.git",
-                "reference": "11e12a3ecdcc2a35f0aa3e1bc3dbcfd2ae0c4a33"
+                "reference": "23a7ff686c618eb1fdc366a285b2583f9c037be2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/rocklobster-in/functions-php/zipball/11e12a3ecdcc2a35f0aa3e1bc3dbcfd2ae0c4a33",
-                "reference": "11e12a3ecdcc2a35f0aa3e1bc3dbcfd2ae0c4a33",
+                "url": "https://api.github.com/repos/rocklobster-in/functions-php/zipball/23a7ff686c618eb1fdc366a285b2583f9c037be2",
+                "reference": "23a7ff686c618eb1fdc366a285b2583f9c037be2",
                 "shasum": ""
             },
             "require": {
@@ -95,23 +95,23 @@
             "description": "Rock Lobster's PHP function library",
             "support": {
                 "issues": "https://github.com/rocklobster-in/functions-php/issues",
-                "source": "https://github.com/rocklobster-in/functions-php/tree/v1.1.0"
+                "source": "https://github.com/rocklobster-in/functions-php/tree/v1.1.1"
             },
-            "time": "2026-10-26T02:23:59+00:00",
-            "published-time": "2026-10-26T02:27:44+00:00"
+            "time": "2026-12-22T07:50:40+00:00",
+            "published-time": "2026-12-22T07:51:30+00:00"
         },
         {
             "name": "rocklobsterinc/swv",
-            "version": "v2.0.8",
+            "version": "v2.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/rocklobster-in/swv-php.git",
-                "reference": "b4ba20fafce0e60c317a777f230748e4204f790d"
+                "reference": "d9baa8075accb236fea680bd6039e5fe33f42024"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/rocklobster-in/swv-php/zipball/b4ba20fafce0e60c317a777f230748e4204f790d",
-                "reference": "b4ba20fafce0e60c317a777f230748e4204f790d",
+                "url": "https://api.github.com/repos/rocklobster-in/swv-php/zipball/d9baa8075accb236fea680bd6039e5fe33f42024",
+                "reference": "d9baa8075accb236fea680bd6039e5fe33f42024",
                 "shasum": ""
             },
             "require": {
@@ -145,23 +145,23 @@
             "description": "Schema-Woven Validation for PHP",
             "support": {
                 "issues": "https://github.com/rocklobster-in/swv-php/issues",
-                "source": "https://github.com/rocklobster-in/swv-php/tree/v2.0.8"
+                "source": "https://github.com/rocklobster-in/swv-php/tree/v2.1.0"
             },
-            "time": "2026-10-26T04:05:53+00:00",
-            "published-time": "2026-10-26T04:06:52+00:00"
+            "time": "2026-12-21T08:41:54+00:00",
+            "published-time": "2026-12-21T08:43:05+00:00"
         },
         {
             "name": "symfony/polyfill-mbstring",
-            "version": "v1.43.3",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-mbstring.git",
-                "reference": "122889ed24dc000165bcbfd77ec412f15cbdfc6a"
+                "reference": "405fab322b57b5de45db8af1b1ef00d2190c8637"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/122889ed24dc000165bcbfd77ec412f15cbdfc6a",
-                "reference": "122889ed24dc000165bcbfd77ec412f15cbdfc6a",
+                "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/405fab322b57b5de45db8af1b1ef00d2190c8637",
+                "reference": "405fab322b57b5de45db8af1b1ef00d2190c8637",
                 "shasum": ""
             },
             "require": {
@@ -213,7 +213,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.43.3"
+                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.44.1"
             },
             "funding": [
                 {
@@ -233,8 +233,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-28T09:35:49+00:00",
-            "published-time": "2026-10-28T10:07:45+00:00"
+            "time": "2026-12-05T12:29:41+00:00",
+            "published-time": "2026-12-05T15:40:28+00:00"
         }
     ],
     "packages-dev": [],

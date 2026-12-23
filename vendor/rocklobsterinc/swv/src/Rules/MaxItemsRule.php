@@ -10,6 +10,8 @@ final class MaxItemsRule extends AbstractRule
 {
     const RULE_NAME = "maxitems";
 
+    const DESCRIPTION = "A `maxitems` rule verifies that the number of selected fields (specified by the `field` property) is zero or a number not larger than the number specified by the `threshold` property.";
+
     /**
      * Rule properties.
      */

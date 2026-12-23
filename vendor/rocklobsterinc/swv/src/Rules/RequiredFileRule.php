@@ -10,6 +10,8 @@ final class RequiredFileRule extends AbstractRule
 {
     const RULE_NAME = "requiredfile";
 
+    const DESCRIPTION = "A `requiredfile` rule verifies that the field specified by the `field` property has a file object value.";
+
     /**
      * Rule properties.
      */

@@ -10,6 +10,8 @@ final class RequiredRule extends AbstractRule
 {
     const RULE_NAME = "required";
 
+    const DESCRIPTION = "A `required` rule verifies that the field specified by the `field` property has a string value.";
+
     /**
      * Rule properties.
      */
