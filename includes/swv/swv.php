@@ -19,8 +19,11 @@ use RockLobsterInc\FormDataTree\{
 /**
  * Returns an associative array of SWV rules.
  */
-function wpcf7_swv_available_rules() {
-	return apply_filters( 'wpcf7_swv_available_rules', Vocabulary::RULES );
+function wpcf7_swv_available_rules(): array {
+	return apply_filters(
+		'wpcf7_swv_available_rules',
+		Vocabulary::RULES
+	);
 }
 
 
@@ -45,65 +48,10 @@ function wpcf7_swv_create_rule( $rule_name, $properties = '' ) {
 /**
  * Returns an associative array of JSON Schema for Contact Form 7 SWV.
  */
-function wpcf7_swv_get_meta_schema() {
-	return array(
-		'$id' => Vocabulary::IDENTIFIER,
-		'$schema' => 'https://json-schema.org/draft/2020-12/schema',
-		'title' => sprintf( 'SWV Core %s', Vocabulary::VERSION ),
-		'type' => 'object',
-		'properties' => array(
-			'version' => array(
-				'type' => 'string',
-			),
-			'locale' => array(
-				'type' => 'string',
-			),
-			'rules' => array(
-				'$dynamicRef' => '#rules',
-			),
-		),
-		'$defs' => array(
-			'rules' => array(
-				'$dynamicAnchor' => 'rules',
-				'type' => 'array',
-				'items' => array(
-					'type' => 'object',
-					'required' => array( 'rule' ),
-					'properties' => array(
-						'rule' => array(
-							'type' => 'string',
-							'enum' => array_keys( wpcf7_swv_available_rules() ),
-						),
-						'rules' => array(
-							'$dynamicRef' => '#rules',
-						),
-						'field' => array(
-							'type' => 'string',
-							'pattern' => '^[A-Za-z][-A-Za-z0-9_:]*$',
-						),
-						'error' => array(
-							'type' => 'string',
-						),
-						'accept' => array(
-							'type' => 'array',
-							'items' => array(
-								'type' => array( 'number', 'string' ),
-							),
-						),
-						'base' => array(
-							'type' => array( 'number', 'string' ),
-						),
-						'interval' => array(
-							'type' => 'number',
-							'minimum' => 0,
-						),
-						'threshold' => array(
-							'type' => array( 'number', 'string' ),
-						),
-					),
-				),
-			),
-		),
+function wpcf7_swv_get_meta_schema(): array {
+	return apply_filters(
+		'wpcf7_swv_get_meta_schema',
+		Vocabulary::getMetaSchema()
 	);
 }
 
