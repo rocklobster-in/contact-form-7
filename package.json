@@ -37,6 +37,6 @@
     "@rocklobsterinc/functions": "^1.0.5",
     "@rocklobsterinc/swv": "^2.1.4",
     "@wordpress/scripts": "^37.3.0",
-    "prettier": "3.9.9"
+    "prettier": "3.10.3"
   }
 }
