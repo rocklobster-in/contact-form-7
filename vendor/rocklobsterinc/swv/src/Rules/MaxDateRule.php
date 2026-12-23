@@ -10,6 +10,8 @@ final class MaxDateRule extends AbstractRule
 {
     const RULE_NAME = "maxdate";
 
+    const DESCRIPTION = "A `maxdate` rule verifies that the field specified by the `field` property is empty or contains a date value that is not later than the date specified by the `threshold` property.";
+
     /**
      * Rule properties.
      */

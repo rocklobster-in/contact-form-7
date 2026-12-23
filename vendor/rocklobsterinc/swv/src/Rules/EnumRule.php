@@ -10,6 +10,8 @@ final class EnumRule extends AbstractRule
 {
     const RULE_NAME = "enum";
 
+    const DESCRIPTION = "An `enum` rule verifies that the field specified by the `field` property is empty or contains a string value that matches one of the values specified by the `accept` property.";
+
     /**
      * Rule properties.
      */

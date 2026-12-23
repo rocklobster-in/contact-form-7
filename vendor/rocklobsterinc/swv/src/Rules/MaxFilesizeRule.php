@@ -10,6 +10,8 @@ final class MaxFilesizeRule extends AbstractRule
 {
     const RULE_NAME = "maxfilesize";
 
+    const DESCRIPTION = "A `maxfilesize` rule verifies that the field specified by the `field` property is empty or contains a file object value, and if it's filled, the file size (in bytes) is not larger than the size specified by the `threshold` property.";
+
     /**
      * Rule properties.
      */

@@ -10,6 +10,8 @@ final class FileRule extends AbstractRule
 {
     const RULE_NAME = "file";
 
+    const DESCRIPTION = "A `file` rule verifies that the field specified by the `field` property is empty or contains a file object value, and its file type matches one of the file types specified by the `accept` property.";
+
     const MIME_TYPES = [
         "application/java" => ["class"],
         "application/javascript" => ["js"],

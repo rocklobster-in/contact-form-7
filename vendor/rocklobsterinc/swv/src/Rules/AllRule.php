@@ -9,6 +9,8 @@ final class AllRule extends CompositeRule
 {
     const RULE_NAME = "all";
 
+    const DESCRIPTION = "An `all` rule verifies that all child rules in the `rules` property that match the current context pass validation. Child rules are evaluated in order from the top; if any rule fails, the iteration terminates at that point.";
+
     /**
      * Rule properties.
      */

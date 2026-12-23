@@ -10,6 +10,8 @@ final class MaxNumberRule extends AbstractRule
 {
     const RULE_NAME = "maxnumber";
 
+    const DESCRIPTION = "A `maxnumber` rule verifies that the field specified by the `field` property is empty or contains a numerical value that is not greater than the number specified by the `threshold` property.";
+
     /**
      * Rule properties.
      */

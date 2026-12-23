@@ -10,6 +10,8 @@ final class NumberRule extends AbstractRule
 {
     const RULE_NAME = "number";
 
+    const DESCRIPTION = "A `number` rule verifies that the field specified by the `field` property is empty or contains a string value that represents a floating-point number.";
+
     /**
      * Rule properties.
      */

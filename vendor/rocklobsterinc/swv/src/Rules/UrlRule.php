@@ -10,6 +10,8 @@ final class UrlRule extends AbstractRule
 {
     const RULE_NAME = "url";
 
+    const DESCRIPTION = "A `url` rule verifies that the field specified by the `field` property is empty or contains a valid URL (only 'http' and 'https' protocols are acceptable).";
+
     const ALLOWED_PROTOCOLS = ["http", "https"];
 
     /**

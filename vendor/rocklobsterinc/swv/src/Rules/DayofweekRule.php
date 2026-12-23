@@ -10,6 +10,8 @@ final class DayofweekRule extends AbstractRule
 {
     const RULE_NAME = "dayofweek";
 
+    const DESCRIPTION = "A `dayofweek` rule verifies that the field specified by the `field` property is empty or contains a date value that is on the day of the week specified by the `accept` property. The `accept` property accepts an array of ISO 8601 integer values representing the days of the week (1 through 7, with 1 being Monday and 7 being Sunday).";
+
     /**
      * Rule properties.
      */

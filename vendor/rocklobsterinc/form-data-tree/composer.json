@@ -8,13 +8,6 @@
       "role": "Developer"
     }
   ],
-  "archive": {
-    "exclude": [
-      "/.*",
-      "/package-lock.json",
-      "/package.json"
-    ]
-  },
   "autoload": {
     "psr-4": {
       "RockLobsterInc\\FormDataTree\\": "src/"

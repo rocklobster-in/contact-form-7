@@ -10,6 +10,8 @@ final class MinNumberRule extends AbstractRule
 {
     const RULE_NAME = "minnumber";
 
+    const DESCRIPTION = "A `minnumber` rule verifies that the field specified by the `field` property is empty or contains a numerical value that is not lower than the number specified by the `threshold` property.";
+
     /**
      * Rule properties.
      */

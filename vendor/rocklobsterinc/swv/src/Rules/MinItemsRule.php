@@ -10,6 +10,8 @@ final class MinItemsRule extends AbstractRule
 {
     const RULE_NAME = "minitems";
 
+    const DESCRIPTION = "A `minitems` rule verifies that the number of selected fields (specified by the `field` property) is zero or a number not smaller than the number specified by the `threshold` property.";
+
     /**
      * Rule properties.
      */

@@ -10,6 +10,8 @@ final class EmailRule extends AbstractRule
 {
     const RULE_NAME = "email";
 
+    const DESCRIPTION = "An `email` rule verifies that the field specified by the `field` property is empty or contains a valid email address.";
+
     /**
      * Rule properties.
      */
