@@ -8,7 +8,7 @@ import {
   InvalidityException as Invalidity,
 } from "@rocklobsterinc/swv";
 
-const { rulesDictionary } = Vocabulary;
+const rulesDictionary = Vocabulary.RULES;
 
 function Schema(properties) {
   CompositeRule.call(this);
