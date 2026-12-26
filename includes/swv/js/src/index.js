@@ -3,10 +3,12 @@ import FormDataTree from "@rocklobsterinc/form-data-tree";
 import { flatten } from "@rocklobsterinc/functions";
 
 import {
+  Vocabulary,
   CompositeRule,
-  rulesDictionary,
   InvalidityException as Invalidity,
 } from "@rocklobsterinc/swv";
+
+const { rulesDictionary } = Vocabulary;
 
 function Schema(properties) {
   CompositeRule.call(this);
