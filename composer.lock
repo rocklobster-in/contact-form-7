@@ -102,16 +102,16 @@
         },
         {
             "name": "rocklobsterinc/swv",
-            "version": "v2.1.0",
+            "version": "v2.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/rocklobster-in/swv-php.git",
-                "reference": "d9baa8075accb236fea680bd6039e5fe33f42024"
+                "reference": "5917af23be2dc9ab2787464613b2c541d8400fd5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/rocklobster-in/swv-php/zipball/d9baa8075accb236fea680bd6039e5fe33f42024",
-                "reference": "d9baa8075accb236fea680bd6039e5fe33f42024",
+                "url": "https://api.github.com/repos/rocklobster-in/swv-php/zipball/5917af23be2dc9ab2787464613b2c541d8400fd5",
+                "reference": "5917af23be2dc9ab2787464613b2c541d8400fd5",
                 "shasum": ""
             },
             "require": {
@@ -145,10 +145,10 @@
             "description": "Schema-Woven Validation for PHP",
             "support": {
                 "issues": "https://github.com/rocklobster-in/swv-php/issues",
-                "source": "https://github.com/rocklobster-in/swv-php/tree/v2.1.0"
+                "source": "https://github.com/rocklobster-in/swv-php/tree/v2.2.1"
             },
-            "time": "2026-12-21T08:41:54+00:00",
-            "published-time": "2026-12-21T08:43:05+00:00"
+            "time": "2026-12-26T05:48:55+00:00",
+            "published-time": "2026-12-26T05:51:06+00:00"
         },
         {
             "name": "symfony/polyfill-mbstring",

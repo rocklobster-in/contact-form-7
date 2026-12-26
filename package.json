@@ -30,6 +30,7 @@
     "build:admin": "wp-scripts build admin/includes/js/src/index.js --output-path=admin/includes/js",
     "packages-update": "wp-scripts packages-update",
     "packages-update:php": "php composer.phar update",
+    "test:swv": "jsonschema validate tests/swv/meta-schema.json tests/swv/schema.json",
     "format": "prettier . --write"
   },
   "devDependencies": {

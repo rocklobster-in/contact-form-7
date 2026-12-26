@@ -5,8 +5,6 @@
     "rules": [
         {
             "rule": "all",
-            "field": "",
-            "error": "",
             "rules": [
                 {
                     "rule": "required",
