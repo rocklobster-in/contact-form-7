@@ -1,0 +1,41 @@
+{
+    "$schema": "https://raw.githubusercontent.com/rocklobster-in/swv/refs/tags/2026-09-20/schema.json",
+    "version": "SWV Core 2026-09-20",
+    "locale": "ja",
+    "rules": [
+        {
+            "rule": "all",
+            "field": "",
+            "error": "",
+            "rules": [
+                {
+                    "rule": "required",
+                    "field": "adelie",
+                    "error": "\u30a2\u30c7\u30ea\u30fc\u30da\u30f3\u30ae\u30f3\u3092\u9078\u629e\u305b\u3088 !"
+                },
+                {
+                    "rule": "required",
+                    "field": "emperor",
+                    "error": "\u30a8\u30f3\u30da\u30e9\u30fc\u30da\u30f3\u30ae\u30f3\u3092 !"
+                }
+            ]
+        },
+        {
+            "rule": "any",
+            "field": "humboldt",
+            "error": "\u30da\u30f3\u30ae\u30f3 !",
+            "rules": [
+                {
+                    "rule": "required",
+                    "field": "gentoo",
+                    "error": ""
+                },
+                {
+                    "rule": "required",
+                    "field": "humboldt",
+                    "error": ""
+                }
+            ]
+        }
+    ]
+}
