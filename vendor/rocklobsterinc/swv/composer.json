@@ -19,7 +19,8 @@
   "scripts": {
     "lint": "parallel-lint src/ tests/",
     "test": "phpunit",
-    "build:readme": "php tools/readme.php > src/Rules/README.md"
+    "build:readme": "php tools/readme.php > src/Rules/README.md",
+    "build:schema": "php tools/jsonschema.php > schema.json"
   },
   "require": {
     "php": ">=8.3",

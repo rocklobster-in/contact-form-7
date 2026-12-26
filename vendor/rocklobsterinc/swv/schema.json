@@ -1,0 +1,84 @@
+{
+  "$id": "https://raw.githubusercontent.com/rocklobster-in/swv/refs/tags/2026-09-20/schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SWV Core 2026-09-20",
+  "type": "object",
+  "properties": {
+    "version": {
+      "type": "string"
+    },
+    "locale": {
+      "type": "string"
+    },
+    "rules": {
+      "$dynamicRef": "#rules"
+    }
+  },
+  "$defs": {
+    "rules": {
+      "$dynamicAnchor": "rules",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["rule"],
+        "properties": {
+          "rule": {
+            "type": "string",
+            "enum": [
+              "all",
+              "any",
+              "date",
+              "dayofweek",
+              "email",
+              "enum",
+              "file",
+              "maxdate",
+              "maxfilesize",
+              "maxitems",
+              "maxlength",
+              "maxnumber",
+              "mindate",
+              "minfilesize",
+              "minitems",
+              "minlength",
+              "minnumber",
+              "number",
+              "required",
+              "requiredfile",
+              "stepnumber",
+              "tel",
+              "time",
+              "url"
+            ]
+          },
+          "rules": {
+            "$dynamicRef": "#rules"
+          },
+          "field": {
+            "type": "string",
+            "pattern": "^[A-Za-z][-A-Za-z0-9_:]*$"
+          },
+          "error": {
+            "type": "string"
+          },
+          "accept": {
+            "type": "array",
+            "items": {
+              "type": ["number", "string"]
+            }
+          },
+          "base": {
+            "type": ["number", "string"]
+          },
+          "interval": {
+            "type": "number",
+            "minimum": 0
+          },
+          "threshold": {
+            "type": ["number", "string"]
+          }
+        }
+      }
+    }
+  }
+}
