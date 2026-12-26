@@ -534,19 +534,16 @@ class WPCF7_Submission {
 	 * Retrieves the request URL of this submission.
 	 */
 	private function get_request_url() {
-		$request_url = path_join(
-			preg_replace( '%(?<!:|/)/.*$%', '', home_url() ),
-			ltrim( wpcf7_get_request_uri(), '/' )
-		);
-
 		if ( self::is_restful() ) {
-			return wp_validate_redirect(
-				wpcf7_superglobal_server( 'HTTP_REFERER' ),
-				$request_url
+			$request_url = wpcf7_superglobal_server( 'HTTP_REFERER' );
+		} else {
+			$request_url = path_join(
+				preg_replace( '%(?<!:|/)/.*$%', '', home_url() ),
+				ltrim( wpcf7_get_request_uri(), '/' )
 			);
 		}
 
-		return $request_url;
+		return wp_validate_redirect( $request_url );
 	}
 
 
