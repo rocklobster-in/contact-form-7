@@ -174,14 +174,29 @@ add_filter(
 );
 
 function wpcf7_captcha_validation_filter( $result, $tag ) {
-	$prefix = wpcf7_superglobal_post( '_wpcf7_captcha_challenge_' . $tag->name );
-	$response = wpcf7_canonicalize( wpcf7_superglobal_post( $tag->name ) );
+	$prefix = wpcf7_superglobal_post(
+		'_wpcf7_captcha_challenge_' . $tag->name
+	);
 
-	if ( ! wpcf7_check_captcha( $prefix, $response ) ) {
-		$result->invalidate( $tag, wpcf7_get_message( 'captcha_not_match' ) );
+	$response = wpcf7_superglobal_post( $tag->name );
+
+	if ( ! is_string( $prefix ) or ! is_string( $response ) ) {
+		$result->invalidate( $tag,
+			wpcf7_get_message( 'captcha_not_match' )
+		);
+	} else {
+		$response = wpcf7_canonicalize( $response );
+
+		if ( ! wpcf7_check_captcha( $prefix, $response ) ) {
+			$result->invalidate( $tag,
+				wpcf7_get_message( 'captcha_not_match' )
+			);
+		}
 	}
 
-	wpcf7_remove_captcha( $prefix );
+	foreach ( wpcf7_array_flatten( $prefix ) as $prefix ) {
+		wpcf7_remove_captcha( $prefix );
+	}
 
 	return $result;
 }
@@ -477,7 +492,7 @@ function wpcf7_check_captcha( $prefix, $response ) {
 	return $captcha->check( $prefix, $response );
 }
 
-function wpcf7_remove_captcha( $prefix ) {
+function wpcf7_remove_captcha( string $prefix ) {
 	if ( ! $captcha = wpcf7_init_captcha() ) {
 		return false;
 	}
