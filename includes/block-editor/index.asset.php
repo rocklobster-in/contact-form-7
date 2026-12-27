@@ -1,6 +1,4 @@
-<?php
-
-return array(
+<?php return array(
 	'dependencies' => array(
 		'react-jsx-runtime',
 		'wp-api-fetch',
@@ -9,7 +7,7 @@ return array(
 		'wp-components',
 		'wp-element',
 		'wp-i18n',
-		'wp-url',
+		'wp-url'
 	),
-	'version' => WPCF7_VERSION,
+	'version' => WPCF7_VERSION
 );

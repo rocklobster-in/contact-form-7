@@ -1,4 +1,6 @@
 <?php return array(
-	'dependencies' => array(),
+	'dependencies' => array(
+
+	),
 	'version' => WPCF7_VERSION
 );

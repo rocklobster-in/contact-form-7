@@ -1,8 +1,6 @@
-<?php
-
-return array(
+<?php return array(
 	'dependencies' => array(
-		'wp-i18n',
+		'wp-i18n'
 	),
-	'version' => WPCF7_VERSION,
+	'version' => WPCF7_VERSION
 );
