@@ -52,6 +52,10 @@ Do you have questions or issues with Contact Form 7? Use these support channels 
 
 == Changelog ==
 
+= 6.2.7 =
+
+* [Release announcement](https://contactform7.com/2026/12/27/contact-form-7-627/)
+
 = 6.2.6 =
 
 * [Release announcement](https://contactform7.com/2026/11/23/contact-form-7-626/)
