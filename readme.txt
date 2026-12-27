@@ -5,7 +5,7 @@ Tags: contact form, schema-woven validation
 Tested up to: 7.2
 Requires at least: 7.1
 Requires PHP: 8.3
-Stable tag: 6.2.5
+Stable tag: 6.2.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
