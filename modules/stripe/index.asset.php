@@ -1,6 +1,6 @@
-<?php
+<?php return array(
+	'dependencies' => array(
 
-return array(
-	'dependencies' => array(),
-	'version' => WPCF7_VERSION,
+	),
+	'version' => WPCF7_VERSION
 );

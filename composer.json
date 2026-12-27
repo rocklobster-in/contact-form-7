@@ -2,6 +2,6 @@
   "require": {
     "rocklobsterinc/form-data-tree": "^v2.0",
     "rocklobsterinc/functions": "^v1.1",
-    "rocklobsterinc/swv": "^v2.0"
+    "rocklobsterinc/swv": "^v2.2"
   }
 }
