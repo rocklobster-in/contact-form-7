@@ -48,7 +48,8 @@ function wpcf7_turnstile_enqueue_scripts() {
 
 	wp_add_inline_script(
 		'cloudflare-turnstile',
-		"document.addEventListener( 'wpcf7submit', e => turnstile.reset() );"
+		"document.addEventListener( 'wpcf7submit', e => { if ( 'undefined' !== typeof turnstile ) { turnstile.reset(); } } );",
+		'before'
 	);
 }
 
