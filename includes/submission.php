@@ -535,15 +535,27 @@ class WPCF7_Submission {
 	 */
 	private function get_request_url() {
 		if ( self::is_restful() ) {
-			$request_url = wpcf7_superglobal_server( 'HTTP_REFERER' );
+			$url = wpcf7_superglobal_post( '_wpcf7_url' );
+			$request_url = is_string( $url )
+				? wp_validate_redirect( $url )
+				: '';
+
+			if ( '' === $request_url ) {
+				$referer = wpcf7_superglobal_server( 'HTTP_REFERER' );
+				$request_url = is_string( $referer )
+					? wp_validate_redirect( $referer )
+					: '';
+			}
+
+			return $request_url;
 		} else {
 			$request_url = path_join(
 				preg_replace( '%(?<!:|/)/.*$%', '', home_url() ),
 				ltrim( wpcf7_get_request_uri(), '/' )
 			);
-		}
 
-		return wp_validate_redirect( $request_url );
+			return wp_validate_redirect( $request_url );
+		}
 	}
 
 

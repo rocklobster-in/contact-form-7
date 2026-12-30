@@ -722,6 +722,13 @@ class WPCF7_ContactForm {
 			$hidden_fields['_wpcf7_container_post'] = (int) get_the_ID();
 		}
 
+		if ( ! WPCF7_Submission::is_restful() and ! wp_doing_ajax() ) {
+			$hidden_fields['_wpcf7_url'] = path_join(
+				preg_replace( '%(?<!:|/)/.*$%', '', home_url() ),
+				ltrim( wpcf7_get_request_uri(), '/' )
+			);
+		}
+
 		if ( $this->nonce_is_active() and is_user_logged_in() ) {
 			$hidden_fields['_wpnonce'] = wpcf7_create_nonce();
 		}
